@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" role="img" aria-label="Amine Kobb — Vastgoedbediende">
+  <rect width="1200" height="630" fill="#FAF7F2"/>
+  <rect x="0" y="0" width="1200" height="12" fill="#BC945B"/>
+  <g font-family="Nunito Sans, Avenir Next, Segoe UI, sans-serif">
+    <text x="90" y="150" font-size="30" font-weight="800" letter-spacing="6" fill="#A37F49">PORTFOLIO</text>
+    <text x="86" y="300" font-size="104" font-weight="800" letter-spacing="-2" fill="#1A1A1A">Amine Kobb</text>
+    <text x="90" y="372" font-size="40" font-weight="700" fill="#55504A">Vastgoedbediende &#183; IMMO ZONE Ninove</text>
+    <text x="90" y="430" font-size="34" font-weight="600" fill="#55504A">Student Bachelor Vastgoed, HOGENT</text>
+    <text x="90" y="548" font-size="28" font-weight="700" fill="#A37F49">Ninove &#183; Aalst &#183; Denderstreek</text>
+  </g>
+  <rect x="980" y="470" width="130" height="130" rx="28" fill="#BC945B"/>
+  <text x="1045" y="560" font-family="Nunito Sans, sans-serif" font-size="62" font-weight="800" text-anchor="middle" fill="#ffffff">AK</text>
+</svg>
