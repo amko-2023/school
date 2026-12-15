@@ -133,6 +133,17 @@
   .card h3{font-size:1.02rem; margin-bottom:.5rem}
   .card p{font-size:.93rem; color:var(--text-soft)}
 
+  /* projects */
+  .projects{display:grid; gap:1.5rem; grid-template-columns:1fr; margin-top:2.5rem}
+  @media (min-width:760px){ .projects{grid-template-columns:repeat(2,1fr)} }
+  .project{background:var(--surface); border:1px solid var(--border); border-radius:var(--radius-lg); overflow:hidden; display:flex; flex-direction:column}
+  .shot{aspect-ratio:16/9; background:var(--accent-soft); border-bottom:1px solid var(--border); display:grid; place-items:center}
+  .shot img{width:100%; height:100%; object-fit:cover}
+  .project-body{padding:1.5rem; flex:1}
+  .project h3{font-size:1.08rem; margin-bottom:.6rem}
+  .project p{font-size:.93rem; color:var(--text-soft)}
+  .tag{display:inline-block; font-size:.7rem; letter-spacing:.1em; text-transform:uppercase; font-weight:800; color:var(--accent-strong); background:var(--accent-soft); padding:.25rem .6rem; border-radius:999px; margin-bottom:.75rem}
+
   /* timeline */
   .timeline{margin:2.5rem auto 0; max-width:760px; position:relative; padding-left:2rem}
   .timeline::before{content:""; position:absolute; left:9px; top:.6rem; bottom:.6rem; width:2px; background:var(--border)}
@@ -196,7 +207,7 @@
     .section{padding-block:1rem; page-break-inside:avoid}
     .contact-band{background:#fff!important; color:#000!important; border-top:1px solid #000}
     .contact-band h2,.contact-band .lede,.contact-band .eyebrow,.contact-list a,.contact-list dt{color:#000!important; opacity:1}
-    .card,.block,.doc,.facts{border:1px solid #999; box-shadow:none}
+    .card,.project,.block,.doc,.facts{border:1px solid #999; box-shadow:none}
     a[href^="http"]::after,a[href^="mailto"]::after{content:" (" attr(href) ")"; font-size:9pt}
   }
 </style>
@@ -210,6 +221,7 @@
     <nav class="nav" aria-label="Hoofdnavigatie">
       <a href="#over">Over mij</a>
       <a href="#werk">Wat ik doe</a>
+      <a href="#projecten">Projecten</a>
       <a href="#traject">Traject</a>
       <a href="#groei">Groei</a>
       <a href="#activiteiten">Activiteiten</a>
@@ -307,7 +319,36 @@
   </div>
 </section>
 
-<section class="section section--tint" id="traject" aria-labelledby="traj-t">
+<section class="section section--tint" id="projecten" aria-labelledby="proj-t">
+  <div class="wrap">
+    <p class="eyebrow">Projecten</p>
+    <h2 id="proj-t">Wat ik zelf gebouwd heb</h2>
+    <p class="lede">Naast mijn werk op kantoor bouw ik hulpmiddelen die het vastgoedwerk sneller en nauwkeuriger maken. Niet als hobby: elk van deze dingen loste een probleem op dat ik in de praktijk tegenkwam.</p>
+    <div class="projects">
+
+      <article class="project">
+        <div class="shot" style="background:#1c1e23; position:relative; overflow:hidden"><img src="flyergenerator.png" alt="Schermafbeelding van de flyergenerator: invoerscherm links, voorbeeld van de A5-voorzijde rechts" width="991" height="887" loading="lazy" style="position:absolute; inset:0; object-fit:contain" /></div>
+        <div class="project-body">
+          <span class="tag">Webtool</span>
+          <h3>Flyergenerator</h3>
+          <p>Pandpubliciteit maken kostte telkens opnieuw tijd in een ontwerpprogramma, en de wettelijk verplichte vermeldingen werden soms vergeten. Deze generator maakt een drukklare A5 voor- en achterzijde in de huisstijl, met de verplichte vermeldingen, de teamprofielen en een QR-code, en exporteert rechtstreeks naar PDF.</p>
+        </div>
+      </article>
+
+      <article class="project">
+        <div class="shot"><img src="schattingstool.png" alt="Schermafbeelding van de schattingstool: invoerscherm met pandgegevens" width="1084" height="610" loading="lazy" /></div>
+        <div class="project-body">
+          <span class="tag">Webtool</span>
+          <h3>Schattingstool</h3>
+          <p>Een tool die vastgoeddata, plannen en referentiepunten samenbrengt tot een onderbouwd schattingsverslag met meerdere scenario's, klaar als PDF voor de eigenaar. Het doel: een schatting die uitlegbaar is, lijn per lijn.</p>
+        </div>
+      </article>
+
+    </div>
+  </div>
+</section>
+
+<section class="section" id="traject" aria-labelledby="traj-t">
   <div class="wrap">
     <p class="eyebrow">Mijn traject</p>
     <h2 id="traj-t">Van student-medewerker naar een eigen BIV-nummer</h2>
@@ -341,7 +382,7 @@
   </div>
 </section>
 
-<section class="section" id="groei" aria-labelledby="groei-t">
+<section class="section section--tint" id="groei" aria-labelledby="groei-t">
   <div class="wrap">
     <p class="eyebrow">Groei en reflectie</p>
     <h2 id="groei-t">Waar ik aan werkte, en wat nog niet af is</h2>
@@ -370,7 +411,7 @@
   </div>
 </section>
 
-<section class="section section--tint" id="activiteiten" aria-labelledby="act-t">
+<section class="section" id="activiteiten" aria-labelledby="act-t">
   <div class="wrap">
     <p class="eyebrow">Activiteiten en initiatieven</p>
     <h2 id="act-t">Elf keer buiten mijn kantoor gaan kijken</h2>
@@ -457,7 +498,7 @@
   </div>
 </section>
 
-<section class="section" id="documenten" aria-labelledby="doc-t">
+<section class="section section--tint" id="documenten" aria-labelledby="doc-t">
   <div class="wrap">
     <p class="eyebrow">Documenten</p>
     <h2 id="doc-t">Cv en motivatiebrief</h2>
