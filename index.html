@@ -163,6 +163,18 @@
   .block .wp{margin-top:.9rem; padding-top:.9rem; border-top:1px solid var(--border); font-size:.88rem; color:var(--text-faint)}
   .block .wp b{color:var(--accent-strong)}
 
+  /* Activiteiten en initiatieven */
+  .acts{display:grid; gap:1.1rem; grid-template-columns:1fr; margin-top:2.5rem}
+  @media(min-width:760px){.acts{grid-template-columns:1fr 1fr}}
+  .act{background:var(--surface); border:1px solid var(--border); border-radius:var(--radius-lg); padding:1.35rem 1.4rem; display:flex; flex-direction:column}
+  .act .when{display:block; font-size:.7rem; letter-spacing:.1em; text-transform:uppercase; font-weight:800; color:var(--accent-strong); margin-bottom:.45rem}
+  .act h3{font-size:.98rem; line-height:1.35; margin-bottom:.5rem}
+  .act p{font-size:.9rem; color:var(--text-soft); margin:0}
+  .act .take{margin-top:.85rem; padding-top:.85rem; border-top:1px solid var(--border); font-size:.86rem; color:var(--text-faint)}
+  .act .take b{color:var(--accent-strong)}
+  .act--key{border-color:var(--accent); box-shadow:inset 3px 0 0 var(--accent)}
+  .acts-note{margin-top:1.75rem; font-size:.86rem; color:var(--text-faint)}
+
   /* documents */
   .docs{display:grid; gap:1rem; grid-template-columns:1fr; margin-top:2.25rem; max-width:720px}
   @media (min-width:620px){ .docs{grid-template-columns:repeat(2,1fr)} }
@@ -212,6 +224,7 @@
       <a href="#projecten">Projecten</a>
       <a href="#traject">Traject</a>
       <a href="#groei">Groei</a>
+      <a href="#activiteiten">Activiteiten</a>
       <a href="#documenten">Documenten</a>
       <a href="#contact" class="cta">Contact</a>
     </nav>
@@ -434,7 +447,94 @@
   </div>
 </section>
 
-<section class="section" id="documenten" aria-labelledby="doc-t">
+<section class="section" id="activiteiten" aria-labelledby="act-t">
+  <div class="wrap">
+    <p class="eyebrow">Activiteiten en initiatieven</p>
+    <h2 id="act-t">Elf keer buiten mijn kantoor gaan kijken</h2>
+    <p class="lede">Naast mijn studie en mijn werk heb ik elf initiatieven gevolgd: opleidingen, een kijkstage, beurzen, bezoeken aan gebouwen, een eigen zaak die ik heb opgestart en weer stopgezet. Niet alles pakte uit zoals gedacht, en net dat zijn de punten waar ik het meeste aan had.</p>
+    <div class="acts">
+      <article class="act act--key">
+        <span class="when">Feb &ndash; mei 2025</span>
+        <h3>Opleiding Energiedeskundige type A (EPC)</h3>
+        <p>Erkende opleiding aan HOGENT: bouwfysica, technische installaties, het Energiebesluit, het inspectieprotocol en de certificatiesoftware. Afgerond met een deelnameattest.</p>
+        <p class="take"><b>Wat ik meeneem:</b> Een woning schat je pas goed in als je weet hoe ze is opgebouwd. Een EPC is geen formaliteit, het is een gevolg van de constructie zelf.</p>
+      </article>
+
+      <article class="act act--key">
+        <span class="when">8 &ndash; 9 april 2025</span>
+        <h3>Kijkstage bij ERA Esperanza, Ninove</h3>
+        <p>Twee volledige dagen meegelopen: vooral op de baan, een inkoopgesprek bij mensen thuis en &rsquo;s avonds verhuurbezoeken. De verplichte kijkstage van het LLL&amp;O-traject.</p>
+        <p class="take"><b>Wat ik meeneem:</b> Twee dagen meelopen toont maar een deel van het verhaal. Nu ik zelf in het vak sta, merk ik dat het beeld dat ik toen kreeg niet volledig klopte.</p>
+      </article>
+
+      <article class="act act--key">
+        <span class="when">April 2026</span>
+        <h3>BSP intro bij Real Estate Academy</h3>
+        <p>Ochtendseminar in Oostkamp rond prospectie, voorbereid met mijn eigen cijfers: warme en koude leads van 2025 met de bijhorende closing ratio.</p>
+        <p class="take"><b>Wat ik meeneem:</b> Elke nee is een stap dichter bij een ja. Een afwijzing is geen resultaat, het is een tussenstap in een reeks.</p>
+      </article>
+
+      <article class="act act--key">
+        <span class="when">Augustus 2026</span>
+        <h3>Tegensprekelijke plaatsbeschrijving, Ninove</h3>
+        <p>Samen met een plaatsbeschrijver een verslag bij aanvang huur opgemaakt voor een appartement: 76 pagina&rsquo;s, ruimte per ruimte, met foto&rsquo;s, meterstanden en sleutels.</p>
+        <p class="take"><b>Wat ik meeneem:</b> Wat niet beschreven staat, wordt geacht in goede staat te zijn. Wat je niet noteert, kan je op het einde van de huur niet meer inroepen.</p>
+      </article>
+
+      <article class="act">
+        <span class="when">Sep &ndash; nov 2025</span>
+        <h3>Student verhuur bij IMMO-NOBELS</h3>
+        <p>Avondbezoeken met kandidaat-huurders, in getimede blokken van vijf minuten per kandidaat.</p>
+        <p class="take"><b>Wat ik meeneem:</b> De ene kandidaat vindt binnen de week een woning, de andere zoekt maanden. Dat ligt niet aan hoeveel moeite iemand doet.</p>
+      </article>
+
+      <article class="act">
+        <span class="when">2025 &ndash; april 2026</span>
+        <h3>Eigen eenmanszaak opgestart en stopgezet</h3>
+        <p>Een zaak rond EPC en plaatsbeschrijvingen: inschrijving in de KBO, btw-nummer, en vooral klanten zoeken. In april 2026 stopgezet.</p>
+        <p class="take"><b>Wat ik meeneem:</b> Ik was ermee begonnen om geld te verdienen, en dat volstaat niet. Ik verdiende wat meer, maar deed werk dat ik niet graag deed.</p>
+      </article>
+
+      <article class="act">
+        <span class="when">Februari 2025</span>
+        <h3>Batibouw, Brussels Expo</h3>
+        <p>De beurshallen doorlopen en standhouders aangesproken over bouwmaterialen, bouwsystemen, dakwerken en renovatie.</p>
+        <p class="take"><b>Wat ik meeneem:</b> Hoeveel vakgebieden er in een woning samenkomen, en dat een makelaar daar genoeg van moet begrijpen om geloofwaardig te blijven.</p>
+      </article>
+
+      <article class="act">
+        <span class="when">December 2026</span>
+        <h3>Webinar VIVO &mdash; Redelijke aanpassingen op de woningmarkt</h3>
+        <p>Webinar van het Vlaams Instituut Vastgoedopleiding, vanuit een samenwerking tussen CIB en de Stad Gent, over toegankelijkheid voor huurders met een handicap.</p>
+        <p class="take"><b>Wat ik meeneem:</b> Een redelijke aanpassing is maatwerk. Het is niet altijd een zware verbouwing die een woning bruikbaar maakt.</p>
+      </article>
+
+      <article class="act">
+        <span class="when">Oktober 2024</span>
+        <h3>Kasteel van Groot-Bijgaarden</h3>
+        <p>Het kasteel en het domein bezocht, met aandacht voor de opbouw van het gebouw en voor wat er in de loop van de jaren is aangepast.</p>
+        <p class="take"><b>Wat ik meeneem:</b> Hoe anders een oud gebouw is opgebouwd dan wat er vandaag gezet wordt. Een kasteel is daar niet het meest representatieve voorbeeld van, maar het verschil valt er wel het sterkst op.</p>
+      </article>
+
+      <article class="act">
+        <span class="when">Mei 2025</span>
+        <h3>Koninklijke Serres van Laken</h3>
+        <p>De serrecomplexen en de omliggende tuinen bezocht tijdens de korte openstelling voor het publiek.</p>
+        <p class="take"><b>Wat ik meeneem:</b> Hoe sterk de omgeving het geheel maakt. De omgeving van een woning bepaalt mee hoe ze overkomt, niet alleen de oppervlakte van het perceel.</p>
+      </article>
+
+      <article class="act">
+        <span class="when">Juni 2024</span>
+        <h3>Atomium, Brussel</h3>
+        <p>De bollen, de verbindingsbuizen en het domein rond het gebouw bezocht.</p>
+        <p class="take"><b>Wat ik meeneem:</b> Een gebouw kan waarde hebben als symbool, los van zijn functie of marktwaarde.</p>
+      </article>
+    </div>
+    <p class="acts-note">De volledige reflectie per activiteit, met de koppeling aan mijn persoonlijk ontwikkelingsplan en het bewijsmateriaal, zit in mijn ontwikkelingsportfolio.</p>
+  </div>
+</section>
+
+<section class="section section--tint" id="documenten" aria-labelledby="doc-t">
   <div class="wrap">
     <p class="eyebrow">Documenten</p>
     <h2 id="doc-t">Cv en motivatiebrief</h2>
